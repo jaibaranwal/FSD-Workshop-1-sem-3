@@ -1,0 +1,13 @@
+{
+  "name": "exp7-mongodb-studentdb",
+  "version": "1.0.0",
+  "description": "Experiment 7: MongoDB connection with studentDB and students collection",
+  "main": "exp7.js",
+  "scripts": {
+    "start": "node exp7.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "mongoose": "^9.0.0"
+  }
+}
