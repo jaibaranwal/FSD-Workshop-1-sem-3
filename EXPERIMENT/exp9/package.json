@@ -1,0 +1,13 @@
+{
+  "name": "exp9-students-rest-api",
+  "version": "1.0.0",
+  "description": "Experiment 9: REST API for students using Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "mongoose": "^9.0.0"
+  }
+}
