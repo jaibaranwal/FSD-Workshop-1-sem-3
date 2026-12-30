@@ -1,0 +1,12 @@
+{
+  "name": "exp8-mongodb-crud",
+  "version": "1.0.0",
+  "description": "Experiment 8: Insert, find ($gt), update ($set), and delete on studentDB.students",
+  "main": "exp8.js",
+  "scripts": {
+    "start": "node exp8.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.10.0"
+  }
+}
